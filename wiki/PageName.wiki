@@ -1,14 +1,14 @@
 #summary One-sentence summary of this page.
 #labels Featured,Phase-Deploy
 
-= Introduction =
+= 说明 =
 
-Add your content here.
+这是我本人学习python与wxpython的同时所学习开发的
 
 
 = Details =
 
-Add your content here.  Format your content with:
+waiting to be added..
   * Text in *bold* or _italic_
   * Headings, paragraphs, and lists
   * Automatic links to other wiki pages
